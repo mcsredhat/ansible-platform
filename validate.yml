@@ -128,7 +128,7 @@
       failed_when: mail_svc.stdout != "active"
 
     - name: Dovecot can authenticate the test user (PostgreSQL passdb)
-      ansible.builtin.command: doveadm auth test test@{{ domain }} TestMailPass2026
+      ansible.builtin.command: doveadm auth test test@{{ domain }} xxxxx
       changed_when: false
       register: mail_auth
       failed_when: "'auth succeeded' not in mail_auth.stdout"
