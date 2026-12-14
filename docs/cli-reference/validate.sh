@@ -39,7 +39,7 @@ curl -s 'http://127.0.0.1:9090/api/v1/query?query=compliance_score_percent' \
 # MAIL tier (mail1) — 7 services + auth + DNS records + backup snapshot
 # ---------------------------------------------------------------------------
 systemctl is-active postfix dovecot rspamd postgresql named nginx postfix_exporter
-doveadm auth test test@platform.lab TestMailPass2026 2>&1 | grep -q "auth succeeded" \
+doveadm auth test test@platform.lab xxxxx 2>&1 | grep -q "auth succeeded" \
   && echo "mail auth: OK" || echo "mail auth: FAILED"
 dig @127.0.0.1 platform.lab MX +short
 dig @127.0.0.1 platform.lab TXT +short

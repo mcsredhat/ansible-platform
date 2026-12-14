@@ -61,4 +61,4 @@ firewall-cmd --reload
 systemctl enable --now dovecot
 
 # --- Test auth (the definitive check) ---
-doveadm auth test test@platform.lab TestMailPass2026    # -> "auth succeeded"
+doveadm auth test test@platform.lab xxxxx    # -> "auth succeeded"
