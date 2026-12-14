@@ -39,7 +39,7 @@ INSERT INTO virtual_domains (name) VALUES ('platform.lab') ON CONFLICT (name) DO
 SQL
 
 # --- Add a mailbox (password stored as SHA512-CRYPT WITH the scheme prefix) ---
-H=$(doveadm pw -s SHA512-CRYPT -p 'TestMailPass2026')
+H=$(doveadm pw -s SHA512-CRYPT -p 'xxxxx')
 sudo -u postgres psql -d mailserver -c \
   "INSERT INTO virtual_users (domain_id, email, password)
    VALUES ((SELECT id FROM virtual_domains WHERE name='platform.lab'),
